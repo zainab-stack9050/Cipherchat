@@ -1,0 +1,8 @@
+.git
+venv
+.env
+certs
+instance
+logs
+tests
+__pycache__
