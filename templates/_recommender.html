@@ -1,0 +1,21 @@
+<section class="panel" aria-labelledby="recommender-heading">
+  <h2 id="recommender-heading">Transport recommender</h2>
+  <p class="muted">Compare carrier compatibility using size estimates only. No secret message or file is uploaded. Estimates do not guarantee successful delivery.</p>
+  <form id="recommender-form" data-image-limit="{{ config.MAX_STEGO_BYTES }}" data-text-limit="{{ config.MAX_TEXT_BYTES }}">
+    <div class="field"><label for="rec-bytes">Secret message UTF-8 bytes</label><input id="rec-bytes" name="bytes" type="number" min="1" max="6000" value="100" required></div>
+    <div class="field"><label for="rec-units">Secret message UTF-16 code units (ASCII: same as bytes)</label><input id="rec-units" name="units" type="number" min="1" max="2000" value="100" required></div>
+    <div class="field"><label for="rec-preferred">Preferred carrier</label><select id="rec-preferred" name="preferred"><option value="any">Any</option><option value="image">Image</option><option value="text">Unicode text</option></select></div>
+    <details><summary>PNG image details</summary>
+      <div class="field"><label for="rec-width">Width (pixels)</label><input id="rec-width" name="width" type="number" min="256" max="4096"></div>
+      <div class="field"><label for="rec-height">Height (pixels)</label><input id="rec-height" name="height" type="number" min="256" max="4096"></div>
+      <label><input name="opaque" type="checkbox"> Fully opaque PNG</label>
+    </details>
+    <details><summary>Unicode carrier details</summary>
+      <div class="field"><label for="rec-cover-units">Visible cover length (UTF-16 code units)</label><input id="rec-cover-units" name="coverUnits" type="number" min="1" max="2000"></div>
+      <label><input name="nonBlank" type="checkbox"> Cover is nonblank</label>
+      <label><input name="joiners" type="checkbox"> Cover contains zero-width joiner or non-joiner</label>
+    </details>
+    <button class="btn btn--primary" type="submit">Compare methods</button>
+  </form>
+  <div id="recommender-results" role="status" aria-live="polite"></div>
+</section>

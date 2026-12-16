@@ -1,0 +1,26 @@
+{% extends "workspace.html" %}
+{% block title %}Stego — CipherChat{% endblock %}
+{% block workspace_content %}
+<header class="workspace-heading">
+  <div><span class="eyebrow">A DIFFERENT WAY TO CONNECT</span><h1>Hidden in plain sight<span class="brand-dot">.</span></h1><p class="muted">Choose how you'd like to carry your message.</p></div>
+  <span class="privacy-pill">{{ icon('shield') }} Encrypted messaging</span>
+</header>
+<section class="transport-section" aria-labelledby="transport-heading">
+  <div class="section-heading"><div><h2 id="transport-heading">Choose your transport</h2><p class="muted">Pick a PNG image or invisible Unicode text.</p></div><span class="step-label">01 / SELECT</span></div>
+  <div class="transport-grid">
+    <a class="transport-card transport-card--available" href="{{ url_for('stego_image') }}">
+      <div class="transport-card-top"><span class="transport-icon">{{ icon('image') }}</span><span class="availability-badge">Ready to use</span></div>
+      <h3>Image</h3><p>More than meets the eye. Hide your encrypted message inside a PNG.</p><span class="transport-card-action">Send with an image {{ icon('arrow') }}</span>
+    </a>
+    <a class="transport-card transport-card--available" href="{{ url_for('stego_text') }}">
+      <div class="transport-card-top"><span class="transport-icon">{{ icon('text') }}</span><span class="availability-badge">Ready to use</span></div>
+      <h3>Unicode</h3><p>A little meaning between the lines. Hide your encrypted message in invisible Unicode characters inside ordinary-looking text.</p><span class="transport-card-action">Send with Unicode {{ icon('arrow') }}</span>
+    </a>
+  </div>
+  <p class="transport-note">{{ icon('lock') }}<span>Image messages use the same end-to-end encryption as your chat.</span></p>
+</section>
+{% include "_recommender.html" %}
+<a class="back-link" href="{{ url_for('auth.chat_placeholder') }}">{{ icon('back') }} Back to chat</a>
+{% endblock %}
+
+{% block workspace_scripts %}<script type="module" src="{{ url_for('static', filename='js/recommender_ui.js') }}"></script>{% endblock %}
