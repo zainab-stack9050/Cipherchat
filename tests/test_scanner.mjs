@@ -210,7 +210,7 @@ test("B3: Chrome canvas.toBlob PNG produced by stego.js embed passes scanPng", a
 
   await new Promise((resolve) => server.listen(0, "127.0.0.1", resolve));
   const port = server.address().port;
-  const profile = await fs.mkdtemp(path.join(os.tmpdir(), "stegchat-b3-"));
+  const profile = await fs.mkdtemp(path.join(os.tmpdir(), "CipherChat-b3-"));
   let chrome;
   let ws;
   try {
@@ -446,7 +446,7 @@ test("14A A2: Chrome canvas.toBlob('image/jpeg', 0.85) passes scanJpeg and scanA
 
   await new Promise((resolve) => server.listen(0, "127.0.0.1", resolve));
   const port = server.address().port;
-  const profile = await fs.mkdtemp(path.join(os.tmpdir(), "stegchat-a2-"));
+  const profile = await fs.mkdtemp(path.join(os.tmpdir(), "CipherChat-a2-"));
   let chrome;
   let ws;
   try {

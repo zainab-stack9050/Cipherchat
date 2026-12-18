@@ -75,7 +75,7 @@ try {
     req.setTimeout(1000, () => req.destroy());
   });
 
-  const auditDir = await fs.mkdtemp(path.join(os.tmpdir(), "stegchat-step14c-audit-"));
+  const auditDir = await fs.mkdtemp(path.join(os.tmpdir(), "CipherChat-step14c-audit-"));
   server = spawn(path.join(root, "venv/Scripts/python.exe"), ["-B", "-c", py], {
     cwd: root,
     windowsHide: true,
@@ -92,8 +92,8 @@ try {
   }
   assert(ready, "HTTPS test server failed to start: " + serverErrors.slice(-1500));
 
-  const profile = await fs.mkdtemp(path.join(os.tmpdir(), "stegchat-step14c-chrome-"));
-  const downloadDir = await fs.mkdtemp(path.join(os.tmpdir(), "stegchat-step14c-dl-"));
+  const profile = await fs.mkdtemp(path.join(os.tmpdir(), "CipherChat-step14c-chrome-"));
+  const downloadDir = await fs.mkdtemp(path.join(os.tmpdir(), "CipherChat-step14c-dl-"));
   browser = spawn(
     process.env.CHROME_BIN || "C:/Program Files/Google/Chrome/Application/chrome.exe",
     [
