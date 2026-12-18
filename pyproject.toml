@@ -4,7 +4,6 @@ version = "1.0.0"
 description = "Secure one-to-one ephemeral messaging with E2EE and steganography (CS-353 Information Security, Group 16)"
 requires-python = ">=3.10"
 
-# Optional Vercel build hooks kept from the original project (see wsgi_vercel.py).
 # Live Socket.IO chat needs a long-lived server; use wsgi.py + Dockerfile for deployment.
 [tool.vercel]
 entrypoint = "wsgi_vercel:app"

@@ -1,4 +1,4 @@
-"""Static SQL safety guard for all non-test Python files in StegChat.
+"""Static SQL safety guard for all non-test Python files in CipherChat.
 
 Verifies by AST and text inspection that no raw SQL execution APIs or
 dynamically formatted strings flowing into SQLAlchemy query builders exist
