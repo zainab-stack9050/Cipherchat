@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: cipherchat
+    runtime: docker
+    plan: free
+    healthCheckPath: /login
+    envVars:
+      - key: SECRET_KEY
+        generateValue: true
+      - key: APP_ORIGIN
+        sync: false   # set to https://<your-service>.onrender.com after first deploy
+      - key: DATABASE_URL
+        value: sqlite:///chat.db
+      - key: CHAT_INACTIVITY_MINUTES
+        value: "10"
