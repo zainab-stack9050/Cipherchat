@@ -2,7 +2,7 @@
  * Cryptographic operations using the browser's Web Crypto API only.
  *
  * Scheme: per-message ephemeral ECDH (P-256) -> AES-256-GCM, with the sender's
- * long-term ECDSA (P-256) signature over the envelope. See docs/SECURITY.md.
+ * long-term ECDSA (P-256) signature over the envelope.
  *
  * SECURITY:
  * - Never export or handle private keys in plaintext (Rule 1).
