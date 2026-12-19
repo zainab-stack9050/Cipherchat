@@ -9,9 +9,6 @@ NUST SEECS · CS-353 Information Security · Group 16
 | Muhammad Hassan | 544023 | E2EE messaging, relay, temporary storage and expiry, chat UI |
 | Mohad Aamir Chaudhry | 569717 | PNG/Unicode modes, security tests, STRIDE documentation |
 
-> Audio/voice steganography and group chat are **out of scope** (see the proposal).
-> The codebase is adapted from an open-source classmate project (`StegChat1`) and
-> reduced/amended to match this proposal. Credit the original author in your report.
 
 ## Features
 
