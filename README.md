@@ -65,10 +65,6 @@ CipherChat needs a host that supports long-lived WebSocket connections (Render, 
 
 SQLite on a free instance resets when the instance restarts, which is acceptable for a demo; set `DATABASE_URL` to a PostgreSQL URL (`postgresql+psycopg://...`) for persistence.
 
-## Original project material
-
-`docs/` (step-by-step design notes), `evidence/` (test and analysis output), `tools/stego_analysis.py` and `PROJECT_STATUS_AUDIT.md` come from the original StegChat project and are kept. Audio steganography and audio attachments were removed from the code and from the docs; `evidence/` logs are historical (see `evidence/NOTE.md`). `wsgi_vercel.py` and `prepare_vercel.py` are the original Vercel hooks; use `wsgi.py` + the Dockerfile for a real deployment.
-
 ## Security documentation
 
 See [docs/SECURITY.md](docs/SECURITY.md) for the OWASP/CIA mapping, STRIDE analysis and demo checklist.
