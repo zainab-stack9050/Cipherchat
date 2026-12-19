@@ -80,7 +80,7 @@ try {
     request.on("error", reject);
     request.setTimeout(1000, () => request.destroy());
   });
-  const auditDirectory = await fs.mkdtemp(path.join(os.tmpdir(), "stegchat-test-audit-"));
+  const auditDirectory = await fs.mkdtemp(path.join(os.tmpdir(), "cipherchat-test-audit-"));
   server = spawn(path.join(root, "venv/Scripts/python.exe"), ["-B", "-c", py], {
     cwd: root, windowsHide: true, stdio: ["ignore", "ignore", "pipe"],
     env: { ...process.env, STEP_TEST_AUDIT_PATH: path.join(auditDirectory, "audit.log") },
@@ -102,7 +102,7 @@ try {
     request.setTimeout(1000, () => { request.destroy(); resolve(false); });
   });
   check("HTTP does not serve the application", !plainServes);
-  const profile = await fs.mkdtemp(path.join(os.tmpdir(), "stegchat-step6-"));
+  const profile = await fs.mkdtemp(path.join(os.tmpdir(), "cipherchat-step6-"));
   browser = spawn(process.env.CHROME_BIN || "C:/Program Files/Google/Chrome/Application/chrome.exe", [
     "--headless=new", "--disable-gpu", "--remote-debugging-port=0",
     "--remote-debugging-address=127.0.0.1", "--user-data-dir=" + profile,
