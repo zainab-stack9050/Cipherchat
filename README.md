@@ -65,6 +65,3 @@ CipherChat needs a host that supports long-lived WebSocket connections (Render, 
 
 SQLite on a free instance resets when the instance restarts, which is acceptable for a demo; set `DATABASE_URL` to a PostgreSQL URL (`postgresql+psycopg://...`) for persistence.
 
-## Security documentation
-
-See [docs/SECURITY.md](docs/SECURITY.md) for the OWASP/CIA mapping, STRIDE analysis and demo checklist.
